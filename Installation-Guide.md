@@ -1,3 +1,5 @@
+对应的文章介绍：
+<li><a id="post_title_link_10718755" href="https://www.cnblogs.com/laozhang-is-phi/p/10718755.html">42 ║ 支持多种数据库 &amp; 快速数据库生成</a></li>
 
 &nbsp;
 
@@ -9,7 +11,7 @@
 *********************************************************
 ### 修改数据库连接字符串
 
-注意：修改完数据库连接字符串以后，一定要F6重新编译项目或者重启项目。
+注意：目前支持 Sqlite、Sqlserver、Mysql、Oracle，如果想要开启指定的数据库，直接 Enabled 为 true 即可，且优先级上边的最高，比如你同时开启了两个，只有上边的起作用。
 
 1、在Blog.Core层 appsettings.json 中，配置自己的字符串
 ```    
