@@ -3,6 +3,15 @@
 
 &nbsp;
 
+### 安装环境
+
+#### 1、必须安装 .NetCore SDK 2.2.x 版本
+#### 2、开发工具可以使用 VS2017+ 或者 VSCode
+
+
+*********************************************************
+&nbsp;
+
 ### 初始项目
 
 ![操作流程](https://github.com/anjoy8/Blog.Core/blob/master/Blog.Core/wwwroot/operateFlow.gif)
