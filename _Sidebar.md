@@ -19,3 +19,24 @@
     * [Repository](https://github.com/anjoy8/Blog.Core/wiki/Cheat-Sheet#Repository)
     * [Log4](https://github.com/anjoy8/Blog.Core/wiki/Cheat-Sheet#Log4)
     * [Appsettings](https://github.com/anjoy8/Blog.Core/wiki/Cheat-Sheet#Appsettings)
+
+
+* [API 地址](http://123.206.33.109:8081)
+
+## 前端项目
+
+* [Blog.Vue](https://github.com/anjoy8/Blog.Vue)
+* [Blog.Admin](https://github.com/anjoy8/Blog.Admin)
+* [Nuxt.tibug](https://github.com/anjoy8/Nuxt.tBug)
+
+
+## 交流与反馈
+
+* [FAQ](https://github.com/anjoy8/Blog.Core/wiki/FAQ) page is a good place to see whether your question is already asked.
+* [Ask a question](https://www.cnblogs.com/laozhang-is-phi/p/9495618.html#tbCommentBody) in cnblogs if you need help.
+* [Submit an issue](https://github.com/anjoy8/Blog.Core/issues/new) if you found a bug or have a feature request.
+* [Open a pull request](https://github.com/anjoy8/Blog.Core/compare) when you prepared to contribute. Before that, it is encouraged to open an issue to discuss.
+
+## 更新日志
+
+* [Change Log](xxxx)
