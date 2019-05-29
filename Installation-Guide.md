@@ -49,6 +49,8 @@
     "Author": "Blog.Core"
 ```
 
-# 3、生成自己的项目模板
+# 3、生成自己的项目
 
-具体请参考这个 wiki：
+
+具体请参考这个 wiki：[Temple-Nuget](https://github.com/anjoy8/Blog.Core/wiki/Temple-Nuget)
+
