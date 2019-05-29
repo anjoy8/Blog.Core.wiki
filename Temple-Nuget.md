@@ -7,7 +7,10 @@ CreateYourProject.bat
 ## 3、输入你项目的名称
 Please set your project name:
 
+![输入项目名](http://123.206.33.109:8081/images/0529164105WeChat%20Image_20190529162409.png)
+
 
 ## 4、检查新生成的文件夹
 在项目最顶部 .1YourProject 下就是你创建的文件
 
+![你的项目文件](http://123.206.33.109:8081/images/0529164105WeChat%20Screenshot_20190529163051.png)
