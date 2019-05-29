@@ -20,3 +20,9 @@ Please set your project name:
 参考我的文章：[https://www.cnblogs.com/laozhang-is-phi/p/10205495.html](https://www.cnblogs.com/laozhang-is-phi/p/10205495.html)
 
 
+![生成 nupkg 包的目录，content 下就是 Blog.Core 的源码](http://123.206.33.109:8081/images%5C0529164740image.png)
+（生成 nupkg 包的目录，content 下就是 Blog.Core 的源码）
+
+ 
+
+
