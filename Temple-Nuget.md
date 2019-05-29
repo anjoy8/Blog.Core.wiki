@@ -1,5 +1,5 @@
 ## 1、检查文件
-检查 Blog.Core.Webapi.Template.1.0.0.nupkg、CreateYourProject.bat 这两个文件是否存在根目录。
+检查 Blog.Core.Webapi.Template.1.0.0.nupkg（这个包我会跟随源码一起更新）、CreateYourProject.bat 这两个文件是否存在根目录。
 
 ## 2、双击批处理文件
 CreateYourProject.bat
@@ -22,7 +22,7 @@ Please set your project name:
 
 ![生成 nupkg 包的目录，content 下就是 Blog.Core 的源码](http://123.206.33.109:8081/images%5C0529164740image.png)
 
-（生成 nupkg 包的目录，content 下就是 Blog.Core 的源码）
+（生成 nupkg 包的目录，content 下就是 Blog.Core 的源码，CMD 命令窗口下，执行命令 nuget pack Blog.Core.Webapi.Template.nuspec ，就能生成 nupkg 包了）
 
  
 
