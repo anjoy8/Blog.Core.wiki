@@ -7,10 +7,15 @@ B、Redis缓存AOP
 C、日志AOP
 D、SqlSugar 生产Sql语句AOP（在仓储层 DbContext.cs 上下文中 _db.Aop.OnLogExecuting）
 
+```
+├─Blog.Core
 ├──AOP
 │   ├─BlogCacheAOP.cs
 │   ├─BlogLogAOP.cs
 │   ├─BlogRedisCacheAOP.cs
+
+
+```
 
 # 3、配置AOP
 
