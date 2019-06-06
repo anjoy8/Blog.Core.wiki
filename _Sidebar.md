@@ -14,6 +14,7 @@
     * [CORS](https://github.com/anjoy8/Blog.Core/wiki/CORS)
     * [DI-AutoFac](https://github.com/anjoy8/Blog.Core/wiki/DI-AutoFac)
     * [DI-NetCore](https://github.com/anjoy8/Blog.Core/wiki/DI-NetCore)
+    * [Filter](https://github.com/anjoy8/Blog.Core/wiki/Filter)
     * [GlobalExceptionsFilter](https://github.com/anjoy8/Blog.Core/wiki/GlobalExceptionsFilter)
     * [HttpContext](https://github.com/anjoy8/Blog.Core/wiki/HttpContext)
     * [Log4](https://github.com/anjoy8/Blog.Core/wiki/Log4)
