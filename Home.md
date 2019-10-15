@@ -40,6 +40,7 @@
     * [T4](https://github.com/anjoy8/Blog.Core/wiki/T4)
     * [Test-xUnit](https://github.com/anjoy8/Blog.Core/wiki/Test-xUnit)
     * [Temple-Nuget ⚡](https://github.com/anjoy8/Blog.Core/wiki/Temple-Nuget)
+    * [UserInfo ⚡](https://github.com/anjoy8/Blog.Core/wiki/UserInfo)
 
 
 * [API 地址](http://core-dotnet.com:8081)
