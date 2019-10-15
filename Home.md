@@ -44,7 +44,7 @@
     * [UserInfo ⚡](https://github.com/anjoy8/Blog.Core/wiki/UserInfo)
 
 
-* [API 地址](http://core-dotnet.com:8081)
+* [API 地址](http://apk.neters.club)
 
 ## 前端项目
 
