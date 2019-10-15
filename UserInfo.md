@@ -1,5 +1,11 @@
 # 获取User info
 
+
+
+> 注意：相关代码是 netcore 3.0分支的
+
+
+
 ### 对应的接口 
 Blog.Core.Common / HttpContextUser / IUser.cs
 
