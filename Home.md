@@ -16,7 +16,7 @@
     * [Appsettings ⚡](https://github.com/anjoy8/Blog.Core/wiki/Appsettings)
     * [Async-Await ⚡](https://github.com/anjoy8/Blog.Core/wiki/Async-Await)
     * [Authorization-Ids4](https://github.com/anjoy8/Blog.Core/wiki/Authorization-Ids4)
-    * [Authorization-JWT](https://github.com/anjoy8/Blog.Core/wiki/Authorization-JWT)
+    * [Authorization-JWT ⚡](https://github.com/anjoy8/Blog.Core/wiki/Authorization-JWT)
     * [AutoMapper](https://github.com/anjoy8/Blog.Core/wiki/AutoMapper)
     * [CORS](https://github.com/anjoy8/Blog.Core/wiki/CORS)
     * [DI-AutoFac](https://github.com/anjoy8/Blog.Core/wiki/DI-AutoFac)
