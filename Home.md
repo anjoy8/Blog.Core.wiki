@@ -9,6 +9,7 @@
 
 * [框架说明 ⚡](https://github.com/anjoy8/Blog.Core/wiki/Getting-Started-with-blogcore)
 * [快速运行 ⚡](https://github.com/anjoy8/Blog.Core/wiki/Installation-Guide)
+* [压测报告 ⚡](https://github.com/anjoy8/Blog.Core/wiki/apachejmeter-Guide)
 * [快速部署 ⚡](https://github.com/anjoy8/Blog.Core/wiki/Installation-Publish)
 * [主要知识点 ⚡](https://github.com/anjoy8/Blog.Core/wiki/Cheat-Sheet)
 
