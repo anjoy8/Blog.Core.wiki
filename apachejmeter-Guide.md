@@ -1,12 +1,12 @@
-#  1、电脑环境
+##  1、电脑环境
 i5 3.3GHz、16G内存、64位系统、300G C盘
 
-# 2、项目系统
+## 2、项目系统
 
 NetCore SDK 3.1
 
 
-# 2、数据库
+## 3、数据库版本
 
 ### Sqlite
 ```
@@ -14,8 +14,14 @@ NetCore SDK 3.1
 压测量：100线程*10000次
 压测时间：30分钟
 压测结果：峰值400M，平均330M
-![http://vueblog.neters.club/images/1209145838WeChat%20Image_20191209145830.png](http://vueblog.neters.club/images/1209145838WeChat%20Image_20191209145830.png)
-
-
 
 ```
+
+ ![图片报告](http://vueblog.neters.club/images/1209145838WeChat%20Image_20191209145830.png)
+
+
+
+
+
+
+
