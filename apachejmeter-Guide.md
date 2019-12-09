@@ -14,7 +14,10 @@ NetCore SDK 3.1
 压测量：100线程*10000次
 压测时间：30分钟
 压测结果：峰值400M，平均330M
-压测条件：关闭MemoryCacheAOP缓存
+压测条件：关闭MemoryCacheAOP缓存、关闭请求日志中间件RequestResponseLog
+
+
+备注：如果开启日志中间件，内存会有增加 ≈330M 左右
 
 ```
 
