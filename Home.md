@@ -26,7 +26,7 @@
     * [Framework  ⚡](https://github.com/anjoy8/Blog.Core/wiki/Framework)
     * [GlobalExceptionsFilter](https://github.com/anjoy8/Blog.Core/wiki/GlobalExceptionsFilter)
     * [HttpContext](https://github.com/anjoy8/Blog.Core/wiki/HttpContext)
-    * [Log4](https://github.com/anjoy8/Blog.Core/wiki/Log4)
+    * [Log4 ⚡](https://github.com/anjoy8/Blog.Core/wiki/Log4)
     * [MemoryCache](https://github.com/anjoy8/Blog.Core/wiki/MemoryCache)
     * [Middleware](https://github.com/anjoy8/Blog.Core/wiki/Middleware)
     * [MiniProfiler](https://github.com/anjoy8/Blog.Core/wiki/MiniProfiler)
