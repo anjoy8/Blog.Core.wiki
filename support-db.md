@@ -1,3 +1,7 @@
+## 提醒
+
+> 目前的单数据库，使用哪个，就把哪个Db 的 Enabled 设置为 true，其他的设置为 false。
+
 ### Sqlite
 
 ```
@@ -7,6 +11,21 @@ appsettings.json 中配置：
     "Enabled": true,
     "SqliteConnection": "WMBlog.db"//只写数据库名就行，我会拼接字符串
   },
+
+
+```
+
+
+### SqlServer
+
+```
+appsettings.json 中配置：
+
+ "SqlServer": {
+   "Enabled": true,
+   "SqlServerConnection": "Server=.;Database=WMBlogDB;User ID=sa;Password=123;",
+   "ProviderName": "System.Data.SqlClient"
+ },
 
 
 ```
