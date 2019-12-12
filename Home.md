@@ -11,6 +11,7 @@
 * [快速运行 ⚡](https://github.com/anjoy8/Blog.Core/wiki/Installation-Guide)
 * [压测报告 ⚡](https://github.com/anjoy8/Blog.Core/wiki/apachejmeter-Guide)
 * [快速部署 ⚡](https://github.com/anjoy8/Blog.Core/wiki/Installation-Publish)
+* [支持的DB ⚡](https://github.com/anjoy8/Blog.Core/wiki/support-db)
 * [主要知识点 ⚡](https://github.com/anjoy8/Blog.Core/wiki/Cheat-Sheet)
 
     * [AOP ⚡](https://github.com/anjoy8/Blog.Core/wiki/AOP)
