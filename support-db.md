@@ -16,7 +16,7 @@ appsettings.json 中配置：
 ```
 
 
-### SqlServer
+### SqlServer（已测试版本：2008 R2 及以上）
 
 ```
 appsettings.json 中配置：
@@ -29,3 +29,19 @@ appsettings.json 中配置：
 
 
 ```
+
+
+### MySql（已测试版本：8.0.18 及以上）
+
+```
+appsettings.json 中配置：
+
+  "MySql": {
+    "Enabled": true,
+    "MySqlConnection": "Server=localhost; Port=3306;Stmt=; Database=wmblogdb; Uid=root; Pwd=456;"
+  },
+
+
+
+```
+
